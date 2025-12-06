@@ -12,3 +12,4 @@
 /home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.pdb
 /home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.genruntimeconfig.cache
 /home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/ref/Treinando C#.dll
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.sourcelink.json
