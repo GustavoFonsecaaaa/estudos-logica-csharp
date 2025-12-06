@@ -1,0 +1,14 @@
+/home/gustavo/Aplicativos do google/Treinando C#/bin/Debug/net8.0/Treinando C#
+/home/gustavo/Aplicativos do google/Treinando C#/bin/Debug/net8.0/Treinando C#.deps.json
+/home/gustavo/Aplicativos do google/Treinando C#/bin/Debug/net8.0/Treinando C#.runtimeconfig.json
+/home/gustavo/Aplicativos do google/Treinando C#/bin/Debug/net8.0/Treinando C#.dll
+/home/gustavo/Aplicativos do google/Treinando C#/bin/Debug/net8.0/Treinando C#.pdb
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.GeneratedMSBuildEditorConfig.editorconfig
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.AssemblyInfoInputs.cache
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.AssemblyInfo.cs
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.csproj.CoreCompileInputs.cache
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.dll
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/refint/Treinando C#.dll
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.pdb
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/Treinando C#.genruntimeconfig.cache
+/home/gustavo/Aplicativos do google/Treinando C#/obj/Debug/net8.0/ref/Treinando C#.dll
